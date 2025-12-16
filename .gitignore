@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*$py.class
+market_data.db
+.env
+.DS_Store
